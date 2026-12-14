@@ -177,6 +177,6 @@ fn main() {
 
 <div align="center">
 
-### *You look up when you wish to be exalted. And I look down because I am exalted.*
+##### You look up when you wish to be exalted. And I look down because I am exalted.
 
 </div>
