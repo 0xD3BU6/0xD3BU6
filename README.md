@@ -151,7 +151,7 @@ fn main() {
              └─ technical analysis & tooling on live cases
 2024 ─────── Sleuther ············ Co-Founder
              └─ blockchain investigation platform for LE / FIU
-2026 ─────── NTRO ················ Offensive Security Research
+2026 ─────── MHA - GOI ················ Offensive Security Research
              └─ web/API exploitation research, OSINT & tracing workflows
 ```
 
@@ -177,8 +177,6 @@ fn main() {
 
 <div align="center">
 
-### *Understand the system. Question its assumptions. Build something better.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" />
+### *You look up when you wish to be exalted. And I look down because I am exalted.*
 
 </div>
