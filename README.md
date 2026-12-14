@@ -29,7 +29,6 @@ struct Shivaay {
     role:     &'static str,
     focus:    Vec<&'static str>,
     languages: Vec<&'static str>,
-    mantra:   &'static str,
 }
 
 fn main() {
@@ -42,7 +41,6 @@ fn main() {
             "Windows internals",
         ],
         languages: vec!["Rust", "Python", "JavaScript", "Bash"],
-        mantra: "Understand the system. Question its assumptions. Build something better.",
     };
 }
 ```
@@ -70,59 +68,6 @@ fn main() {
 
 ---
 
-## 🧰 Things To Know About Me
-
-<details open>
-<summary><b>⚡ Quick facts</b></summary>
-<br/>
-
-- 🏗️ **Co-founded [Sleuther](https://github.com/0xD3BU6)**, a blockchain investigation platform built for law-enforcement and FIU workflows
-- 🔗 Built **Bitcoin address clustering** (common-input ownership, change detection, CoinJoin filtering, audited union-find merges, ML classification). The Neo4j graph held **23M+ active clusters**
-- 📊 Built chain-ingestion pipelines covering **1.5M+ labelled entity addresses**, plus a FastAPI **demixing service** for peel-chain tracing against a local Electrum node
-- 🧅 Built dark-web and crypto threat-intelligence collection systems: crawlers → ingestion → indexed search
-- 🔑 Owned **stealer-log and compromised-credential search** over large datasets
-- 🐧 Currently building a **native Linux workspace for parallel coding agents** in Rust + GTK4
-- 🏆 Won the **National Police Hackathon 2025** and **Smart India Hackathon 2024**
-
-</details>
-
-<details>
-<summary><b>💬 Ask me about</b></summary>
-<br/>
-
-- Bitcoin clustering heuristics, CoinJoin, and peel-chain tracing
-- Web / API vulnerability research and exploitation
-- Tor, hidden services, and OSINT/SOCMINT workflows
-- Building TUIs and CLIs in Rust
-- Sandboxing and containing AI coding agents
-
-</details>
-
-<details>
-<summary><b>🤝 Reach out if</b></summary>
-<br/>
-
-- You're working on AI agent security, isolation, or evals
-- You want to talk blockchain forensics or threat intelligence
-- You're into Rust, Linux tooling, or Windows internals
-- You think a system's assumptions deserve a second look
-
-</details>
-
----
-
-## 🚀 Selected Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🧩 **[CMUXP](https://github.com/0xD3BU6/CMUXP)** | Native Linux workspace for parallel coding agents: split terminal/browser panes, persistent workspaces, Git tooling, a companion CLI, and workspace-level network sandbox controls | `Rust` `GTK4` `VTE` `WebKit` `Unix IPC` |
-| 🧠 **[GitMind](https://github.com/0xD3BU6/GitMind)** | LLM-assisted Git TUI. Status, diffs, history, branches and commits, with commit messages drafted from staged diffs via OpenAI-compatible models. Static musl releases for x86_64 & aarch64 | `Rust` `ratatui` `git2` `GitHub Actions` |
-| 🔬 **[PSLens](https://github.com/0xD3BU6/PSLens)** | Rust-based workbench for structured PowerShell internals research and repeatable technical experiments | `Rust` `PowerShell` `Windows Internals` |
-| 🎯 **[Mono Session](https://github.com/0xD3BU6/Mono-Session)** | Focused Linux coding workspace: editor + terminal + research browser for timed, distraction-free sessions. Suppresses AI-assistant shortcuts while a session is active | `Linux` `SQLite` `Desktop Tooling` |
-| 🧅 **[Tor Investigation Framework](https://github.com/0xD3BU6/Tor-Investigation-Framework)** | Automated workflow integrating hidden-service discovery and analysis tools for deanonymisation research | `Python` `OSINT` `Tor` |
-
----
-
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -141,32 +86,6 @@ fn main() {
 | **Investigation** | OSINT / SOCMINT · Dark-web research · Blockchain tracing · Threat intelligence |
 
 ---
-
-## 🧭 Journey
-
-```text
-2022 ─────── Friday Intel ········ R&D / Threat Intelligence Engineer
-             └─ dark-web + crypto intel collection, stealer-log search
-2024 ─────── Haryana Police ······ Cybercrime Internship
-             └─ technical analysis & tooling on live cases
-2024 ─────── Sleuther ············ Co-Founder
-             └─ blockchain investigation platform for LE / FIU
-2026 ─────── MHA - GOI ················ Offensive Security Research
-             └─ web/API exploitation research, OSINT & tracing workflows
-```
-
----
-
-## 🏆 Achievements & Certifications
-
-| 🏅 Achievements | 📜 Certifications |
-|---|---|
-| 🥇 National Police Hackathon 2025: **Winner** | **ASCP**: API Security Certified Professional |
-| 🥇 Smart India Hackathon 2024: **Winner** | **CRTA**: Certified Red Team Analyst |
-| 🎖️ Yukti Innovation Challenge: **Regional Finalist** | **CAPIE**: Certified API Hacking Expert |
-
----
-
 ## 📡 Find Me
 
 - **GitHub:** [@0xD3BU6](https://github.com/0xD3BU6)
